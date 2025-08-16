@@ -29,10 +29,12 @@ This project aims to help learners understand the basics of memory allocation in
 
 To build and test this project, simply compile the `mem_allocator.c` file and run the resulting executable. The `main` function provides a simple test harness to exercise the memory allocator functions.
 
-## License
-
-This project is released under the MIT License. See `LICENSE` for details.
-
 ## Acknowledgments
 
-This project was inspired by various online resources and tutorials on C programming and memory allocation.
+This project was inspired by various online resources and tutorials on C programming and memory allocation, including:
+
+* [Memory Allocators 101: Write a Simple Memory Allocator](https://arjunsreedharan.org/post/148675821737/memory-allocators-101-write-a-simple-memory) by Arjun Sreedharan.
+
+## Special Thanks
+
+* Arjun Sreedharan for his excellent tutorial on memory allocators, which served as a starting point for this project.
